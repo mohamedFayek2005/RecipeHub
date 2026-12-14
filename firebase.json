@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "recipehub-d980d",
+          "appId": "1:721976472683:android:65dec96e175d2d54de2d2e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "recipehub-d980d",
+          "configurations": {
+            "android": "1:721976472683:android:65dec96e175d2d54de2d2e",
+            "ios": "1:721976472683:ios:e66de9d92b861778de2d2e",
+            "macos": "1:721976472683:ios:e66de9d92b861778de2d2e",
+            "web": "1:721976472683:web:bfd677194c025620de2d2e",
+            "windows": "1:721976472683:web:2339ad7467704676de2d2e"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

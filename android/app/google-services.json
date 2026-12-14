@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "721976472683",
+    "project_id": "recipehub-d980d",
+    "storage_bucket": "recipehub-d980d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721976472683:android:65dec96e175d2d54de2d2e",
+        "android_client_info": {
+          "package_name": "com.example.recipe_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmmAu7pbrz7Wf0QiwtutFrZOvS4eFF2XE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
